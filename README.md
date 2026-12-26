@@ -1,16 +1,22 @@
-# Scale institutional knowledge using Copilot Spaces
+# OctoAcme Project Management Docs
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+A guide to OctoAcme's project management approach and the process documents that support it.
 
-Hey LeslawLeslaw!
+## Project management processes
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+OctoAcme moves work through initiation, planning, execution, release, and retrospective improvement. Initiation validates the business need, measurable outcomes, stakeholders, timeline, risks, resources, and readiness to plan; approved work is then broken into a prioritized backlog with estimates, acceptance criteria, a Definition of Done, milestones, dependencies, and an initial test approach.
 
-Remember, it's self-paced so feel free to take a break! ☕️
+During execution, teams use a project board and regular communication to track work, quality, risks, and dependencies. Project Managers coordinate delivery and stakeholder updates, Product Managers define outcomes and prioritize the backlog, Developers implement and test features, QA validates acceptance criteria, and stakeholders provide input and approvals. Daily standups, weekly delivery and PM/PdM syncs, milestone reviews, and documented status updates keep teams aligned and surface blockers for timely escalation.
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/LeslawLeslaw/skills-scale-institutional-knowledge-using-copilot-spaces-1/issues/1)
+Quality and release readiness are built into the workflow through unit and integration tests, CI linting and security scans, end-to-end smoke tests, and manual acceptance testing when needed. Pull requests are kept small, linked to requirements, and reviewed before merging. Releases require completed acceptance criteria, passing checks, release notes, rollback planning, staging verification, production checks, stakeholder announcements, and post-release feedback. Retrospectives capture lessons and turn them into owned, tracked action items for continuous improvement.
 
----
+## Process documents
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
+- [Project Management Overview](docs/octoacme-project-management-overview.md)
+- [Project Initiation](docs/octoacme-project-initiation.md)
+- [Project Planning](docs/octoacme-project-planning.md)
+- [Execution and Tracking](docs/octoacme-execution-and-tracking.md)
+- [Risk Management and Communication](docs/octoacme-risks-and-communication.md)
+- [Release and Deployment](docs/octoacme-release-and-deployment.md)
+- [Retrospective and Continuous Improvement](docs/octoacme-retrospective-and-continuous-improvement.md)
+- [Roles and Personas](docs/octoacme-roles-and-personas.md)
